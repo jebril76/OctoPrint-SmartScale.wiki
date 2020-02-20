@@ -19,7 +19,7 @@ Optional:
 * Head to [Thingiverse]() and download the Zipfile.
 * Print 2 Arms, 1 Base, 1 Container Electronics with cover, 1 Container Silica with cover.
 * Print one Displayholder of your choice.
-* Print one Filamentoutlet of your choice (If not Included in your Displayholder).
+* Print one Filamentoutlet of your choice (If not included in your Displayholder).
 
 # Wiring:
 Wire everything up like shown in the following diagram:
