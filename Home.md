@@ -6,6 +6,7 @@ Welcome to the OctoPrint-SmartScale wiki!
 * 2 Loadcells 5kg
 * 1 Hx711 Modul
 * 1 Ssd1306
+
 Optional: 
 * 3,3v Relais and 5w Reptile Heatingpad (14x14cm)
 
