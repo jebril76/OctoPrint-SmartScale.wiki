@@ -15,4 +15,15 @@ Wire everything up like shown in the following diagram:
 
 Skip the Relais and Heater if you don't have one.
 
-ff
+Flash the Wemos via USB:
+Disconnect all unneeded USB-Devices and plugin the Wemos.
+Download the latest Zipfile provided on this [Repository](https://github.com/Jebril76/SmartScale_USB/releases).
+Extract the firmware.bin.
+Download the lastest Zipfile provided on this [Repository](https://github.com/letscontrolit/ESPEasy/releases).
+Extract esptool.exe and flashESP8266.exe to the directory with the Binfile and start FlashESP8266.exe.
+
+Start Flashesp8266.com, select the firmware.bin file and the COM-Port that your Wemos is connected to.
+(If unsure check this [Video](https://www.youtube.com/watch?v=VGW2dCGNBD0)).
+Press Flash and wait till finished.
+
+
