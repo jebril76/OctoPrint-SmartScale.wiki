@@ -11,5 +11,6 @@ Optional:
 * 3,3v Relais
 
 Wire everything up like shown in the following diagram:
-![](https://user-images.githubusercontent.com/59363807/74954340-4061ae80-5403-11ea-99ac-0d1a2382a0c2.JPG)
+![](https://user-images.githubusercontent.com/59363807/74954776-eca39500-5403-11ea-8fd2-4c057d919443.JPG)
+
 ff
