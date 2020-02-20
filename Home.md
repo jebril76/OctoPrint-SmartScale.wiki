@@ -33,11 +33,10 @@ Skip the Relais and Heater if you don't have one.
 * Extract the firmware.bin.
 * Download the lastest asset (zip) provided on this [Repository](https://github.com/letscontrolit/ESPEasy/releases).
 * Extract esptool.exe and flashESP8266.exe to the directory with the binfile and start FlashESP8266.exe.
+* Select the firmware.bin file and the COM-Port that your Wemos is connected to. (If unsure check this [Video](https://www.youtube.com/watch?v=VGW2dCGNBD0)).
+*Press Flash and wait till finished.
 
 
-Start Flashesp8266.exe, select the firmware.bin file and the COM-Port that your Wemos is connected to.
-(If unsure check this [Video](https://www.youtube.com/watch?v=VGW2dCGNBD0)).
-Press Flash and wait till finished.
 
 
 
