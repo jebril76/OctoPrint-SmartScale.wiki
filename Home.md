@@ -12,6 +12,7 @@ Optional:
 
 Wire everything up like shown in the following diagram:
 ![](https://user-images.githubusercontent.com/59363807/74954776-eca39500-5403-11ea-8fd2-4c057d919443.JPG)
-Skip the Relai and Heater if you don't have one.
+
+Skip the Relais and Heater if you don't have one.
 
 ff
