@@ -1,5 +1,7 @@
 Welcome to the OctoPrint-SmartScale wiki!
 
+# Everything provided here is to be used at your own risk.
+
 # BOM:
 * 1 ESP8266 Wemos D1 Mini
 * 1 BME280 (4 Pin Version)
@@ -10,6 +12,9 @@ Welcome to the OctoPrint-SmartScale wiki!
 * 4 M4x20 Screws (Countersunk)
 * 2 M4x20 Screws (Dome)
 * 2 M4 Nuts
+* 4 608 Bearings
+* 4 M8 Locknuts
+* 1 15cm M8 threaded Rod
 
 
 Optional: 
@@ -20,6 +25,7 @@ Optional:
 * Print 2 Arms, 1 Base, 1 Container Electronics with cover, 1 Container Silica with cover.
 * Print one Displayholder of your choice.
 * Print one Filamentoutlet of your choice (If not included in your Displayholder).
+* Build Scale like shown on the Pictures.
 
 # Wiring:
 Wire everything up like shown in the following diagram:
@@ -36,8 +42,19 @@ Skip the Relais and Heater if you don't have one.
 * Select the firmware.bin file and the COM-Port that your Wemos is connected to. (If unsure check this [Video](https://www.youtube.com/watch?v=VGW2dCGNBD0)).
 * Press Flash and wait till finished.
 
+# Octoprint Plugin:
+* Start Octoprint and open the Pluginmanager. 
+* Click "mode" and paste this Link into the URL field. 
+* Click "Install".
+* Click "Restart Octoprint now".
+
+# Setting up Plugin:
+* Measure the weight of your Coil with a regular Kitchenscale. (It should be around 180gr.)
+* Head to SmartScale's Settings and save the correct Altitude, and Coilweight.
+* Reopen the Settings and head to Calibration. 
+* Follow the Instructions given there.
 
 
+Hope you had fun building this and enjoy using it.
 
-
-
+I will not ask you for a donation for my work. Instead i ask you to support Gina Häußge aka Foosel. Without here there would be no Octoprint. Thanks for your endless effort!
