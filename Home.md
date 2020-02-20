@@ -1,6 +1,7 @@
 Welcome to the OctoPrint-SmartScale wiki!
 
-# Everything provided here is to be used at your own risk.
+# Everything provided here is to be used at your own risk! 
+# Consider this as Work in Progress!
 
 # BOM:
 * 1 ESP8266 Wemos D1 Mini
