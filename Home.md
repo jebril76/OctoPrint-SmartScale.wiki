@@ -61,6 +61,7 @@ Skip the Relais and Heater if you don't have one.
 * Head to SmartScale's Settings and save the correct Altitude, and Coilweight.
 * Reopen the Settings and head to Calibration. 
 * Follow the Instructions given there.
+* Enter the specs of your Filament in the SmartScale-Tab and klick "Add Filament".
 
 
 Hope you had fun building this and enjoy using it.
