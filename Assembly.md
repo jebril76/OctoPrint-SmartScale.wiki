@@ -1,5 +1,5 @@
 # Assembly:
-Coil Assembly: M8 rod, 4 Bearings, 4 M8 Nuts
+Coil Assembly: M8 rod, 4 Bearings, 4 M8 Locknuts
 ![Coil_assembly1](https://user-images.githubusercontent.com/59363807/75023666-7bfa8800-5498-11ea-9b14-3365951edc70.jpg)
 ![Coil_assembly2](https://user-images.githubusercontent.com/59363807/75023673-7dc44b80-5498-11ea-81a8-70493aba246b.jpg)
 ![Coil_assembly3](https://user-images.githubusercontent.com/59363807/75023677-7ef57880-5498-11ea-983c-81649b05c7b0.jpg)
