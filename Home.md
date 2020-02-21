@@ -50,11 +50,9 @@ Skip the Relais and Heater if you don't have one.
 
 # Octoprint Plugin:
 * Start Octoprint and open the Pluginmanager. 
-* Click "mode" and paste this Link:
+* Click "mode" and paste the following link into the URL field:
 
 [https://github.com/jebril76/OctoPrint-SmartScale/archive/master.zip](https://github.com/jebril76/OctoPrint-SmartScale/archive/master.zip)
-
-into the URL field. 
 * Click "Install".
 * Click "Restart Octoprint now".
 
