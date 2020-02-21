@@ -6,6 +6,7 @@ Welcome to the OctoPrint-SmartScale wiki!
 [Get a first impression on Youtube here.](https://www.youtube.com/watch?v=lZznkP-F4qI)
 
 # BOM:
+* 1[Ikea 10.6l dryboy](https://user-images.githubusercontent.com/59363807/75049011-c0eae280-54c9-11ea-97be-e3f3b05aad90.JPG)
 * 1 [ESP8266 Wemos D1 Mini](https://user-images.githubusercontent.com/59363807/75026882-faa5f400-549d-11ea-9fa3-9ce022a568ee.jpg) 3€
 * 1 [BME280 (5v - 4 Pin Version)](https://user-images.githubusercontent.com/59363807/75026886-fd084e00-549d-11ea-9481-0ccaa447f0a2.jpg) 3€
 * 2 [Loadcells 5kg](https://user-images.githubusercontent.com/59363807/75026895-02659880-549e-11ea-84d5-6e0ca5cc7c51.jpg) 3€
