@@ -8,7 +8,7 @@ Welcome to the OctoPrint-SmartScale wiki!
 * 1 [BME280 (5v - 4 Pin Version)](https://cdn.shopify.com/s/files/1/1509/1638/products/gy-bme280-barometrischer-sensor-fur-temperatur-luftfeuchtigkeit-und-luftdruckaz-deliveryaz-delivery-23703958_x700.jpg?v=1573042356) 3€
 * 2 [Loadcells 5kg](https://cdn.semaf.at/media/image/product/1982/md/load-cell-5kg.jpg) 3€
 * 1 [Hx711 Modul](https://images-na.ssl-images-amazon.com/images/I/71o%2BzzWUG6L._SL1500_.jpg) 1€
-* 1 Ssd1306
+* 1 [Ssd1306](https://i.ebayimg.com/images/g/ykEAAOSwrbJc3TVR/s-l1600.jpg) 2,5€
 * 4 M5x20 Screws (Countersunk)
 * 6 M4x20 Screws (Dome)
 * 2 M4 Nuts
