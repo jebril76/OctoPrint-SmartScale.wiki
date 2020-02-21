@@ -1,0 +1,5 @@
+![OP_Navbar](https://user-images.githubusercontent.com/59363807/75045687-0f957e00-54c4-11ea-8295-026c661a6d7b.JPG)
+![OP_Settings](https://user-images.githubusercontent.com/59363807/75045690-102e1480-54c4-11ea-9120-aef897a8b048.JPG)
+![OP_Status](https://user-images.githubusercontent.com/59363807/75045692-10c6ab00-54c4-11ea-892c-a61756073284.JPG)
+![OP_Tab](https://user-images.githubusercontent.com/59363807/75045695-10c6ab00-54c4-11ea-9ac4-af7d8e315b53.JPG)
+![OP_Calibration](https://user-images.githubusercontent.com/59363807/75045697-115f4180-54c4-11ea-857f-4c1e1cba754f.JPG)
