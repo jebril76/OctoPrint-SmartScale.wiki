@@ -18,16 +18,15 @@ Welcome to the OctoPrint-SmartScale wiki!
 * 1 USB-Cable
 
 Optional: 
-* 3,3v Relais and  [Reptile Heaterpad 5w 14x14cm](https://user-images.githubusercontent.com/59363807/75027184-6be5a700-549e-11ea-8789-f1606a308b66.jpg) 4€
+* 3,3v Relais and  [Reptile Heaterpad 5w 14x14cm](https://user-images.githubusercontent.com/59363807/75027184-6be5a700-549e-11ea-8789-f1606a308b66.jpg) 2,5€ and 4€
 * [USB Panel Monut Adapter](https://user-images.githubusercontent.com/59363807/75026948-127d7800-549e-11ea-8da2-ed879c446602.jpg) 3€
 
 
 # Printing:
 * Head to [Thingiverse]() and download the Zipfile.
-* Print 2 Arms, 1 Base, 1 Container Electronics with cover, 1 Container Silica with cover.
+* Print 2 [Arms](https://user-images.githubusercontent.com/59363807/75023000-56b94a00-5497-11ea-8219-29c98d862342.jpg), 1 [Base](https://user-images.githubusercontent.com/59363807/75022966-4c974b80-5497-11ea-8ce2-50ddeb61f763.jpg), 1 [Container Electronics](https://user-images.githubusercontent.com/59363807/75023873-d4318a00-5498-11ea-8778-9ec6426a7325.jpg) with [cover](https://user-images.githubusercontent.com/59363807/75023000-56b94a00-5497-11ea-8219-29c98d862342.jpg), 1 [Container Silica](https://user-images.githubusercontent.com/59363807/75023851-cda31280-5498-11ea-8b81-a4184d0fafac.jpg) with [cover](https://user-images.githubusercontent.com/59363807/75023000-56b94a00-5497-11ea-8219-29c98d862342.jpg).
 * Print one Displayholder of your choice.
 * Print one Filamentoutlet of your choice (If not included in your Displayholder).
-* Build Scale like shown on the Pictures.
 
 # Assembly:
 [Follow this Guide.](https://github.com/jebril76/OctoPrint-SmartScale/wiki/Assembly)
