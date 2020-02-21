@@ -1,4 +1,3 @@
-# Assembly:
 Coil Assembly: M8 rod, 4 Bearings, 4 M8 Locknuts
 ![Coil_assembly1](https://user-images.githubusercontent.com/59363807/75023666-7bfa8800-5498-11ea-9b14-3365951edc70.jpg)
 Carefully screw 2 Nuts against eachother to get a grip on the rod.
