@@ -4,11 +4,11 @@ Welcome to the OctoPrint-SmartScale wiki!
 # Consider this as Work in Progress!
 
 # BOM:
-* 1 [ESP8266 Wemos D1 Mini](https://satkit.de/image/cache/catalog/products/wemos-d1-mini-nodemcu-wifi-esp8266-entwicklungsboard-iot-arduino-esp8266-arduino-7480-700x700.jpg) 3€
-* 1 [BME280 (5v - 4 Pin Version)](https://cdn.shopify.com/s/files/1/1509/1638/products/gy-bme280-barometrischer-sensor-fur-temperatur-luftfeuchtigkeit-und-luftdruckaz-deliveryaz-delivery-23703958_x700.jpg?v=1573042356) 3€
-* 2 [Loadcells 5kg](https://cdn.semaf.at/media/image/product/1982/md/load-cell-5kg.jpg) 3€
-* 1 [Hx711 Modul](https://images-na.ssl-images-amazon.com/images/I/71o%2BzzWUG6L._SL1500_.jpg) 1€
-* 1 [Ssd1306](https://i.ebayimg.com/images/g/ykEAAOSwrbJc3TVR/s-l1600.jpg) 2,5€
+* 1 [ESP8266 Wemos D1 Mini](https://user-images.githubusercontent.com/59363807/75026882-faa5f400-549d-11ea-9fa3-9ce022a568ee.jpg) 3€
+* 1 [BME280 (5v - 4 Pin Version)](https://user-images.githubusercontent.com/59363807/75026886-fd084e00-549d-11ea-9481-0ccaa447f0a2.jpg) 3€
+* 2 [Loadcells 5kg](https://user-images.githubusercontent.com/59363807/75026895-02659880-549e-11ea-84d5-6e0ca5cc7c51.jpg) 3€
+* 1 [Hx711 Modul](https://user-images.githubusercontent.com/59363807/75026908-05608900-549e-11ea-89ba-dc2e16364a8a.jpg) 1€
+* 1 [Ssd1306](https://user-images.githubusercontent.com/59363807/75026924-098ca680-549e-11ea-9db5-0d40f8165da6.jpg) 2,5€
 * 4 M5x20 Screws (Countersunk)
 * 6 M4x20 Screws (Dome)
 * 2 M4 Nuts
@@ -18,8 +18,8 @@ Welcome to the OctoPrint-SmartScale wiki!
 * 1 USB-Cable
 
 Optional: 
-* 3,3v Relais and  [Reptile Heaterpad 5w 14x14cm](https://i.ebayimg.com/images/g/JzkAAOSwo61cuMUy/s-l400.jpg) 4€
-* [USB Panel Monut Adapter](https://images-na.ssl-images-amazon.com/images/I/51%2B0qPugNXL._SL1024_.jpg) 3€
+* 3,3v Relais and  [Reptile Heaterpad 5w 14x14cm](https://user-images.githubusercontent.com/59363807/75027184-6be5a700-549e-11ea-8789-f1606a308b66.jpg) 4€
+* [USB Panel Monut Adapter](https://user-images.githubusercontent.com/59363807/75026948-127d7800-549e-11ea-8da2-ed879c446602.jpg) 3€
 
 
 # Printing:
