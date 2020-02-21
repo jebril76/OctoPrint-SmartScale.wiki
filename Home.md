@@ -29,6 +29,9 @@ Optional:
 * Print one Filamentoutlet of your choice (If not included in your Displayholder).
 * Build Scale like shown on the Pictures.
 
+# Assembly:
+[Follow this Guide.](https://github.com/jebril76/OctoPrint-SmartScale/wiki/Assembly)
+
 # Wiring:
 Wire everything up like shown in the following diagram:
 ![](https://user-images.githubusercontent.com/59363807/74954776-eca39500-5403-11ea-8fd2-4c057d919443.JPG)
