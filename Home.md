@@ -4,10 +4,10 @@ Welcome to the OctoPrint-SmartScale wiki!
 # Consider this as Work in Progress!
 
 # BOM:
-* 1 ESP8266 Wemos D1 Mini
-* 1 BME280 (4 Pin Version)
-* 2 Loadcells 5kg
-* 1 Hx711 Modul
+* 1 [ESP8266 Wemos D1 Mini](https://satkit.de/image/cache/catalog/products/wemos-d1-mini-nodemcu-wifi-esp8266-entwicklungsboard-iot-arduino-esp8266-arduino-7480-700x700.jpg) 3€
+* 1 [BME280 (5v - 4 Pin Version)](https://cdn.shopify.com/s/files/1/1509/1638/products/gy-bme280-barometrischer-sensor-fur-temperatur-luftfeuchtigkeit-und-luftdruckaz-deliveryaz-delivery-23703958_x700.jpg?v=1573042356) 3€
+* 2 [Loadcells 5kg](https://cdn.semaf.at/media/image/product/1982/md/load-cell-5kg.jpg) 3€
+* 1 [Hx711 Modul](https://images-na.ssl-images-amazon.com/images/I/71o%2BzzWUG6L._SL1500_.jpg) 1€
 * 1 Ssd1306
 * 4 M5x20 Screws (Countersunk)
 * 6 M4x20 Screws (Dome)
@@ -18,8 +18,10 @@ Welcome to the OctoPrint-SmartScale wiki!
 * 1 USB-Cable
 
 Optional: 
-* 3,3v Relais and  [Reptile Heaterpad 5w 14x14cm](https://i.ebayimg.com/images/g/JzkAAOSwo61cuMUy/s-l400.jpg)
-* [USB Panel Monut Adapter](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.amazon.de%2FWasserdichte-Steckdose-Au%25C3%259Fenbereich-USB-Buchse-Connector%2Fdp%2FB07ZP3S351&psig=AOvVaw155yZKUM316vD9hJzAb700&ust=1582365769473000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCOCNnN6y4ucCFQAAAAAdAAAAABAD)
+* 3,3v Relais and  [Reptile Heaterpad 5w 14x14cm](https://i.ebayimg.com/images/g/JzkAAOSwo61cuMUy/s-l400.jpg) 4€
+* [USB Panel Monut Adapter](https://images-na.ssl-images-amazon.com/images/I/51%2B0qPugNXL._SL1024_.jpg) 3€
+
+
 # Printing:
 * Head to [Thingiverse]() and download the Zipfile.
 * Print 2 Arms, 1 Base, 1 Container Electronics with cover, 1 Container Silica with cover.
