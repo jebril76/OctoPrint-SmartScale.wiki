@@ -9,18 +9,17 @@ Welcome to the OctoPrint-SmartScale wiki!
 * 2 Loadcells 5kg
 * 1 Hx711 Modul
 * 1 Ssd1306
-* 4 M3x20 Screws (Dome)
-* 4 M4x20 Screws (Countersunk)
-* 2 M4x20 Screws (Dome)
+* 4 M5x20 Screws (Countersunk)
+* 6 M4x20 Screws (Dome)
 * 2 M4 Nuts
 * 4 608 Bearings
 * 4 M8 Locknuts
 * 1 15cm M8 threaded Rod
-
+* 1 USB-Cable
 
 Optional: 
-* 3,3v Relais and 5w Reptile Heatingpad (14x14cm)
-
+* 3,3v Relais and  [Reptile Heaterpad 5w 14x14cm](https://i.ebayimg.com/images/g/JzkAAOSwo61cuMUy/s-l400.jpg)
+* [USB Panel Monut Adapter](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.amazon.de%2FWasserdichte-Steckdose-Au%25C3%259Fenbereich-USB-Buchse-Connector%2Fdp%2FB07ZP3S351&psig=AOvVaw155yZKUM316vD9hJzAb700&ust=1582365769473000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCOCNnN6y4ucCFQAAAAAdAAAAABAD)
 # Printing:
 * Head to [Thingiverse]() and download the Zipfile.
 * Print 2 Arms, 1 Base, 1 Container Electronics with cover, 1 Container Silica with cover.
