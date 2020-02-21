@@ -18,8 +18,8 @@ Welcome to the OctoPrint-SmartScale wiki!
 * 1 USB-Cable
 
 Optional: 
-* 1 Bowden Tube
-* 1 M6 Bowden Cuppler
+* Bowden Tube
+* M6 Bowden Cuppler
 * 3,3v Relais and  [Reptile Heaterpad 5w 14x14cm](https://user-images.githubusercontent.com/59363807/75027184-6be5a700-549e-11ea-8789-f1606a308b66.jpg) 2,5€ and 4€
 * [USB Panel Monut Adapter](https://user-images.githubusercontent.com/59363807/75026948-127d7800-549e-11ea-8da2-ed879c446602.jpg) 3€
 
