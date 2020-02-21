@@ -9,12 +9,12 @@ Welcome to the OctoPrint-SmartScale wiki!
 * 2 [Loadcells 5kg](https://user-images.githubusercontent.com/59363807/75026895-02659880-549e-11ea-84d5-6e0ca5cc7c51.jpg) 3€
 * 1 [Hx711 Modul](https://user-images.githubusercontent.com/59363807/75026908-05608900-549e-11ea-89ba-dc2e16364a8a.jpg) 1€
 * 1 [Ssd1306](https://user-images.githubusercontent.com/59363807/75026924-098ca680-549e-11ea-9db5-0d40f8165da6.jpg) 2,5€
-* 4 M5x20 Screws (Countersunk)
-* 6 M4x20 Screws (Dome)
-* 2 M4 Nuts
-* 4 608 Bearings
-* 4 M8 Locknuts
-* 1 15cm M8 threaded Rod
+* 4 [M5x20 Screws (Countersunk)](https://user-images.githubusercontent.com/59363807/75023904-ddbaf200-5498-11ea-91f4-ff9a1d5bb2b1.jpg)
+* 6 [M4x20 Screws (Dome)](https://user-images.githubusercontent.com/59363807/75023904-ddbaf200-5498-11ea-91f4-ff9a1d5bb2b1.jpg)
+* 2 [M4 Nuts](https://user-images.githubusercontent.com/59363807/75023904-ddbaf200-5498-11ea-91f4-ff9a1d5bb2b1.jpg)
+* 4 [608 Bearings](https://user-images.githubusercontent.com/59363807/75023673-7dc44b80-5498-11ea-81a8-70493aba246b.jpg)
+* 4 [M8 Locknuts](https://user-images.githubusercontent.com/59363807/75023673-7dc44b80-5498-11ea-81a8-70493aba246b.jpg)
+* 1 [15cm M8 threaded Rod](https://user-images.githubusercontent.com/59363807/75023673-7dc44b80-5498-11ea-81a8-70493aba246b.jpg)
 * 1 USB-Cable
 
 Optional: 
