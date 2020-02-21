@@ -16,6 +16,8 @@ Welcome to the OctoPrint-SmartScale wiki!
 * 4 [M8 Locknuts](https://user-images.githubusercontent.com/59363807/75023673-7dc44b80-5498-11ea-81a8-70493aba246b.jpg)
 * 1 [15cm M8 threaded Rod](https://user-images.githubusercontent.com/59363807/75023673-7dc44b80-5498-11ea-81a8-70493aba246b.jpg)
 * 1 USB-Cable
+* 1 Bowden Tube
+* 1 M6 Bowden Cuppler
 
 Optional: 
 * 3,3v Relais and  [Reptile Heaterpad 5w 14x14cm](https://user-images.githubusercontent.com/59363807/75027184-6be5a700-549e-11ea-8789-f1606a308b66.jpg) 2,5€ and 4€
