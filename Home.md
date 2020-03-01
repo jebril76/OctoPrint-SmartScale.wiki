@@ -5,6 +5,7 @@ Welcome to the OctoPrint-SmartScale wiki!
 
 Youtube:
 * [Get a first impression on Youtube here.](https://www.youtube.com/watch?v=lZznkP-F4qI)
+* [Using the Scale with Octoprint](https://www.youtube.com/watch?v=36KKreMlCSU)
 * [Video about the Octoprint Plugin](https://www.youtube.com/watch?v=9OWzhXeI2hA)
 # BOM:
 * 1 [Ikea 10.6l Drybox](https://user-images.githubusercontent.com/59363807/75049011-c0eae280-54c9-11ea-97be-e3f3b05aad90.JPG) 8€
