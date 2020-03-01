@@ -72,6 +72,6 @@ Skip the Relais and Heater if you don't have one.
 
 Hope you have fun building this and enjoy using it.
 
-Inspired by Gina Häußge, dieki, waltmoorhouse, threxi and many many more.
+Inspired by Gina Häußge, dieki, waltmoorhouse, threxi, OutsourcedGuru, jneilliii, FormerLurker and many many more.
 
 I will not ask you for a donation for my work. Instead i ask you to support Gina Häußge aka Foosel. Without her there would be no Octoprint. Thanks for your endless effort!
