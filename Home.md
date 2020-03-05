@@ -26,7 +26,7 @@ Optional:
 * Bowden Tube
 * M6 Bowden Cuppler
 * [3,3v high Relais](https://user-images.githubusercontent.com/59363807/75030480-80c53900-54a4-11ea-8a76-cb4bdc2f41ad.jpg) and  [Reptile Heaterpad 5w 14x14cm](https://user-images.githubusercontent.com/59363807/75027184-6be5a700-549e-11ea-8789-f1606a308b66.jpg) 2,5€ and 4€
-* [USB Panel Monut Adapter](https://user-images.githubusercontent.com/59363807/75026948-127d7800-549e-11ea-8da2-ed879c446602.jpg) 3€ and shielded Male A to Male A USB-Cable.
+* [USB Panel Mount Adapter](https://user-images.githubusercontent.com/59363807/75026948-127d7800-549e-11ea-8da2-ed879c446602.jpg) 3€ and shielded Male A to Male A USB-Cable.
 * Powered USB-Hub.
 
 
