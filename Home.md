@@ -23,6 +23,7 @@ Youtube:
 * 1 shielded USB-Cable (avoid unneeded length)
 
 Optional: 
+* [old inner tubing for a bike to insulate openings in the Box](https://user-images.githubusercontent.com/59363807/76076043-5bedbd00-5f9e-11ea-8d54-a060f9f4063b.jpg)
 * Bowden Tube
 * M6 Bowden Cuppler
 * [3,3v high Relais](https://user-images.githubusercontent.com/59363807/75030480-80c53900-54a4-11ea-8a76-cb4bdc2f41ad.jpg) and  [Reptile Heaterpad 5w 14x14cm](https://user-images.githubusercontent.com/59363807/75027184-6be5a700-549e-11ea-8789-f1606a308b66.jpg) 2,5€ and 4€
