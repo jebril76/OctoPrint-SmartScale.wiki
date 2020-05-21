@@ -12,6 +12,8 @@ Communication from ESP to Octoprint:
 
 [U:zz;W:yy:L:xx;T:ww;R:vv;A:uu;P:tt]
 
+
+
 Synthax: 
 
 U: measured Weight
@@ -27,6 +29,8 @@ R: relative humidity
 A: absolute amount of water = calculated by R, T, and Containersize
 
 P: preassure
+
+
 
 
 Communication from Octoprint to ESP:
